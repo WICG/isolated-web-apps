@@ -67,7 +67,7 @@ Isolation=] mitigates side-channel attacks, and browsers and operating systems
 have experimented with permission interfaces based on selecting particular
 files and devices to make access more scoped and understandable to users. Each
 of these advancements either improved the safety guarantees of the web
-platform, or guided users towards a more accurate expection of a page's
+platform, or guided users towards a more accurate expectation of a page's
 behavior, and unlocked new classes of capabilities that could be brought safely
 to the web.
 
